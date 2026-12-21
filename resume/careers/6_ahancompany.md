@@ -3,7 +3,7 @@
 # Aha&Company
 
 - 2021-11-15 ~ 2024-08-20 (2 years 9 months)
-- Designed backend systems and developed API services and core shared features
+- Designed backend systems and built APIs and core shared features
 
 ## Tech Stack
 
@@ -20,12 +20,12 @@
   - Unified the codebase in an Nx monorepo and split services into modules to share common functionality
   - Designed the ERD and built a mapping layer between the cache and the DBMS
   - Optimized the caching strategy with `xFetch`
-  - Built a transpiler to automate API SDK generation and distribution from OpenAPI specifications
+  - Built a transpiler that automatically generated and distributed API SDKs from OpenAPI specifications
   - Introduced E2E tests with third-party service mocks and strengthened the type system for core business logic
 - **Impact**:
   - Achieved at least 95% E2E test coverage and minimized runtime errors
   - Improved code safety and developer productivity with stronger typing
-  - Reduced API response times and improved data processing efficiency through cache optimization
+  - Optimized caching, reducing API response times and improving data processing efficiency
   - Streamlined frontend and backend collaboration by automating SDK generation and distribution
 
 ### Offerwall Advertising
@@ -61,7 +61,7 @@
 - **Tech**: TypeScript, NestJS, TypeORM, Bull, PostgreSQL, Redis, Amazon ECS, Amazon RDS, Amazon ElastiCache
 - **Details**:
   - Built RESTful APIs for membership and payment management
-  - Integrated a payment gateway for recurring card payment registration, cancellation, and failure handling
+  - Integrated a payment gateway to set up and cancel recurring card payments and handle payment failures
   - Automated renewal date adjustments and scheduled retries for failed payments in each billing cycle
   - Used Redis INCR/DECR to update seat counts and prevent race conditions during concurrent payments
 - **Impact**:
@@ -83,12 +83,12 @@
 ### TypeScript Adoption and NestJS Migration
 
 - **Period**: 6 months
-- **Role**: ERD design, API development, migration script development, and data migration (team of 2)
+- **Role**: ERD design, API development, data migration, and migration scripting (team of 2)
 - **Tech**: TypeScript, NestJS, TypeORM, Bull, PostgreSQL, Redis, Amazon ECS, Amazon RDS, Amazon ElastiCache
 - **Details**:
-  - Analyzed the legacy system, defined types for each data model, and restructured modules for maintainability and scalability
+  - Analyzed the legacy system, defined types for each data model, and restructured service modules to make them easier to maintain and scale
   - Built a strongly typed wrapper for TypeORM Query Builder, optimized queries, and distributed read load with Redis caching
-  - Consolidated bulk messaging on an asynchronous queue and developed a shared interface and SDK for interservice messaging
+  - Consolidated bulk messaging on an asynchronous queue and built a shared interface and SDK for messaging between services
   - Packaged shared modules and set up a private npm registry for code sharing across services
   - Validated operations and monitoring features with an admin dashboard prototype
 - **Impact**:

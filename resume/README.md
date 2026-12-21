@@ -2,12 +2,12 @@
 
 # Jung Beom-Ku
 
-## Summary
+## About Me
 
-I'm a full-stack and platform engineer building web applications and backend systems since 2016.
-At [QPLACE](https://www.qplace.kr/), I work on product development, shared libraries, and deployment infrastructure.
-Previously, I led frontend teams and designed the backend architecture for [Aha](https://www.a-ha.io/), a platform with at least 10 million monthly active users.
-I focus on simplifying legacy systems, strengthening type safety with TypeScript, and automating testing and deployment.
+Hi, I'm Jung Beom-Ku. I've been building web applications and backend systems since 2016.
+At [QPLACE](https://www.qplace.kr/), I work on the customer website, internal tools, backend APIs, shared libraries, and deployment setups.
+Before that, I led frontend teams, and at [Aha](https://www.a-ha.io/) I designed and built backend APIs for a service with at least 10 million monthly active users.
+I mainly work in TypeScript and care about building systems that stay easy to maintain through strong types, testing, and automation.
 
 ## Core Skills
 

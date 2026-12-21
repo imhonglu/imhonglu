@@ -19,8 +19,8 @@
 - **Details**:
   - Defined requirements during planning and designed a scalable, maintainable app
   - Designed and built a Lerna monorepo
-  - Built a Storybook component library and automated its docs to standardize UI and development practices
+  - Built a Storybook component library and automated its documentation to standardize the UI and development practices
   - Established code review guidelines and introduced PR reviews and pair programming
 - **Impact**:
   - Improved code quality and cut maintenance costs by adopting TypeScript and refining PR reviews
-  - Accelerated new feature development by 30% through greater reuse of design system UI components
+  - Developed new features 30% faster by reusing more UI components from the design system

@@ -3,7 +3,7 @@
 # SoftwareInLife
 
 - 2021-04-26 ~ 2021-11-12 (6 months)
-- Led a three-person frontend team and designed and implemented a design system
+- Led a three-person frontend team while designing and building a design system
 
 ## Tech Stack
 
@@ -14,17 +14,17 @@
 ### Next-Generation ERP
 
 - **Period**: 6 months
-- **Role**: Frontend lead, core architecture, type system and state management design, and component library development (team of 3)
+- **Role**: Frontend lead responsible for designing the core architecture, type system, and state management and building the component library (team of 3)
 - **Tech**: TypeScript, React, MobX, Emotion, Storybook, Lerna
 - **Details**:
   - Analyzed the JavaScript codebase and phased in TypeScript
-  - Designed a modular Lerna monorepo to meet the client's ERP maintenance and scalability needs
+  - Designed a modular Lerna monorepo to make the client's ERP system easier to maintain and scale
   - Used MobX and MVC to decouple the frontend from the backend and simplify testing
   - Built a Storybook component library and automated documentation
   - Built a type-safe icon library (SVG -> web font -> typed components)
   - Established code review guidelines and introduced PR reviews and pair programming
 - **Impact**:
-  - Increased development speed by 30% through greater reuse of design system UI components
+  - Reused more UI components from the design system, increasing development speed by 30%
   - Improved code quality and cut refactoring costs by adopting TypeScript and refining PR reviews
 
 ### React-Based Teams Add-on Performance Optimization
