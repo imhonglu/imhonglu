@@ -1,4 +1,4 @@
-[Resume](../README.md) > SoftwareInLife · [한국어](./5_softwareinlife_kr.md)
+[Resume](../README.md) > SoftwareInLife | [한국어](./5_softwareinlife_kr.md)
 
 # SoftwareInLife
 
@@ -21,7 +21,7 @@
   - Designed a modular Lerna monorepo to meet the client's ERP maintenance and scalability needs
   - Used MobX and MVC to decouple the frontend from the backend and simplify testing
   - Built a Storybook component library and automated documentation
-  - Built a type-safe icon library (SVG → web font → typed components)
+  - Built a type-safe icon library (SVG -> web font -> typed components)
   - Established code review guidelines and introduced PR reviews and pair programming
 - **Impact**:
   - Increased development speed by 30% through greater reuse of design system UI components

@@ -1,4 +1,4 @@
-[Resume](../README.md) > NewsJelly · [한국어](./1_newsjelly_kr.md)
+[Resume](../README.md) > NewsJelly | [한국어](./1_newsjelly_kr.md)
 
 # NewsJelly
 

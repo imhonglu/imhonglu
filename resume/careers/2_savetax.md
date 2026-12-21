@@ -1,4 +1,4 @@
-[Resume](../README.md) > SaveTax · [한국어](./2_savetax_kr.md)
+[Resume](../README.md) > SaveTax | [한국어](./2_savetax_kr.md)
 
 # SaveTax
 

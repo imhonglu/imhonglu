@@ -1,4 +1,4 @@
-[Resume](../README.md) > BrainCrew · [한국어](./3_braincrew_kr.md)
+[Resume](../README.md) > BrainCrew | [한국어](./3_braincrew_kr.md)
 
 # BrainCrew
 

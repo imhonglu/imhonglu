@@ -1,4 +1,4 @@
-[Resume](../README.md) > Aha&Company · [한국어](./6_ahancompany_kr.md)
+[Resume](../README.md) > Aha&Company | [한국어](./6_ahancompany_kr.md)
 
 # Aha&Company
 

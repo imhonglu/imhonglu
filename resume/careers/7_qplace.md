@@ -1,4 +1,4 @@
-[Resume](../README.md) > QPLACE · [한국어](./7_qplace_kr.md)
+[Resume](../README.md) > QPLACE | [한국어](./7_qplace_kr.md)
 
 # QPLACE
 

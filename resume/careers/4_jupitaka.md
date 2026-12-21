@@ -1,4 +1,4 @@
-[Resume](../README.md) > Jupitaka · [한국어](./4_jupitaka_kr.md)
+[Resume](../README.md) > Jupitaka | [한국어](./4_jupitaka_kr.md)
 
 # Jupitaka
 
