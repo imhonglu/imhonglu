@@ -1,118 +1,97 @@
-[Resume](../README.md) &gt; [Aha&Company](./6_ahancompany.md)
+[Resume](../README.md) > Aha&Company | [한국어](./6_ahancompany_kr.md)
 
 # Aha&Company
 
-- 2021-11-15 ~ 2024-08-20 (2 years 7 months)
-- Designed backend systems and developed API services and core common features.
+- 2021-11-15 ~ 2024-08-20 (2 years 9 months)
+- Designed backend systems and built APIs and core shared features for a service with at least 10 million monthly active users
 
-## Main Tech Stack
+## Tech Stack
 
-- TS, NestJS, TypeORM, BullJS, PgSQL, Nx, OpenAPI, AWS ECS, AWS RDS, AWS ElastiCache
+- TypeScript, NestJS, TypeORM, Bull, PostgreSQL, Redis, Nx, OpenAPI, Amazon ECS, Amazon RDS, Amazon ElastiCache
 
 ## Key Projects
 
-### Nx-based Monorepo Implementation and Codebase Enhancement
+### Nx Monorepo Adoption and Codebase Improvements
 
-- Purpose: Introduction of monorepo for codebase unification and service modularization
-- Duration: 10 months
-- Team Size: 4 members
-- Role & Contribution: Monorepo architecture design, common module development, API development (≥70%)
-- Environment: TS, NestJS, TypeORM, BullJS, PgSQL, Nx, OpenAPI, AWS ECS, AWS RDS, AWS ElastiCache
-- Details:
-  - Designed and implemented Nx-based monorepo architecture
-  - Implemented common features and designed ERD
-  - Enhanced caching strategy with `xFetch` and implemented cache-DBMS mapping layer
-  - Developed API SDK auto-generation transpiler based on OpenAPI specs
-  - Introduced E2E testing with third-party service mocking
-  - Enhanced type system for core business logic
-- Key Achievements:
-  - Achieved over 95% coverage through E2E test implementation, minimizing runtime errors
-  - Improved API response time and data processing efficiency through cache strategy optimization
-  - Enhanced backend-frontend collaboration through API SDK automation
-  - Increased code safety and development productivity through type system enhancement
+- **Period**: 10 months
+- **Role**: Nx monorepo design and implementation, shared module and API development (team of 4)
+- **Tech**: TypeScript, NestJS, TypeORM, Bull, PostgreSQL, Nx, OpenAPI, Amazon ECS, Amazon RDS, Amazon ElastiCache
+- **Details**:
+  - Unified the codebase in an Nx monorepo and split services into modules to share common functionality
+  - Designed the ERD and built a mapping layer between the cache and the DBMS
+  - Optimized the caching strategy with `xFetch`
+  - Built a transpiler that automatically generated and distributed API SDKs from OpenAPI specifications
+  - Introduced E2E tests with third-party service mocks and strengthened the type system for core business logic
+- **Impact**:
+  - Achieved at least 95% E2E test coverage and minimized runtime errors
+  - Improved code safety and developer productivity with stronger typing
+  - Optimized caching, reducing API response times and improving data processing efficiency
+  - Streamlined frontend and backend collaboration by automating SDK generation and distribution
 
-### Offerwall Advertising Project
+### Offerwall Advertising
 
-- Purpose: Backend design and implementation for offerwall advertising system
-- Duration: 2 months
-- Team Size: 1 member
-- Role & Contribution: Ad data processing design, API and reward system development (100%)
-- Environment: TS, NestJS, TypeORM, BullJS, PgSQL, AWS ECS, AWS RDS, AWS ElastiCache
-- Details:
-  - Designed ERD and developed RESTful APIs for ad transactions and reward data
-  - Built Redis-based buffer layer and implemented ad event synchronization
-  - Applied composite indexes and implemented transaction data validation
-  - Implemented token price integration and ad reward confirmation logic
-- Key Achievements:
-  - Reduced API response time through Redis-based buffer layer for ad transaction data sync
-  - Increased concurrent request handling capacity and reduced system load
-  - Improved reward accuracy through token price-based reward confirmation logic
+- **Period**: 2 months
+- **Role**: Ad data processing design, API and reward system development (solo)
+- **Tech**: TypeScript, NestJS, TypeORM, Bull, PostgreSQL, Redis, Amazon ECS, Amazon RDS, Amazon ElastiCache
+- **Details**:
+  - Designed the ERD and built RESTful APIs for ad transactions and rewards
+  - Used a Redis buffer to synchronize ad event and transaction data
+  - Validated ad transaction data and applied composite indexes
+  - Factored token price changes into reward confirmation
+- **Impact**:
+  - Reduced API latency and system load while increasing concurrent request throughput with Redis buffering
+  - Improved reward accuracy with token price data
 
-### Expert Homepage / Consultation Project
+### Expert Homepages and Consultations
 
-- Purpose: System development for expert online profiles and consultation services
-- Duration: 6 months
-- Team Size: 2 members
-- Role & Contribution: ERD design, API development (≥90%), OpenAPI-based third-party API SDK development (100%)
-- Environment: TS, NestJS, TypeORM, BullJS, PgSQL, AWS ECS, AWS RDS, AWS ElastiCache
-- Details:
-  - Participated in ERD design for expert profiles and consultation data
-  - Designed and implemented RESTful APIs for expert homepage and consultation management
-  - Developed internal SDK for third-party consultation API integration based on OpenAPI specs
-  - Implemented type-safe wrapper modules for API request/response models
-- Key Achievements:
-  - Standardized third-party API integration through OpenAPI-based internal SDK
-  - Built expert homepage and consultation management system with data storage/retrieval APIs
+- **Period**: 6 months
+- **Role**: ERD co-design, API development, and SDK development for third-party consultation APIs (team of 2)
+- **Tech**: TypeScript, NestJS, TypeORM, Bull, PostgreSQL, OpenAPI, Amazon ECS, Amazon RDS, Amazon ElastiCache
+- **Details**:
+  - Designed and built RESTful APIs to store and retrieve expert profiles and consultation records
+  - Unified request and response models with type-safe wrappers in an internal SDK built from OpenAPI specifications
+- **Impact**:
+  - Built a management system for expert homepages and consultations
+  - Standardized third-party API integration and request models
 
-### Membership Project
+### Subscription Membership System
 
-- Purpose: Subscription-based membership system implementation and recurring payment feature development
-- Duration: 4 months
-- Team Size: 3 members
-- Role & Contribution: ERD design, recurring payment system development (100%), Redis-based seat allocation and concurrency control logic development (100%)
-- Environment: TS, NestJS, TypeORM, BullJS, PgSQL, AWS ECS, AWS RDS, AWS ElastiCache
-- Details:
-  - Participated in ERD design and implemented RESTful APIs for membership and payment data
-  - Implemented card recurring payment registration/cancellation and payment failure handling through PG integration
-  - Developed payment cycle, retry logic, and renewal date adjustment features
-  - Implemented seat quantity control using Redis INCR/DECR commands to prevent Race Conditions between concurrent payment requests
-- Key Achievements:
-  - Built recurring payment system with automatic renewal and payment retry mechanism
-  - Implemented stable concurrent payment processing with Redis-based seat allocation control
+- **Period**: 4 months
+- **Role**: ERD co-design, recurring billing system development, and Redis-based seat allocation and concurrency control (team of 3)
+- **Tech**: TypeScript, NestJS, TypeORM, Bull, PostgreSQL, Redis, Amazon ECS, Amazon RDS, Amazon ElastiCache
+- **Details**:
+  - Built RESTful APIs for membership and payment management
+  - Integrated a payment gateway to set up and cancel recurring card payments and handle payment failures
+  - Automated renewal date adjustments and scheduled retries for failed payments in each billing cycle
+  - Used Redis INCR/DECR to update seat counts and prevent race conditions during concurrent payments
+- **Impact**:
+  - Automated recurring card payment renewals
+  - Stabilized concurrent payment processing and prevented overbooking with Redis
 
-### In-service Advertising Project
+### In-Service Advertising
 
-- Purpose: In-service ad system implementation and third-party ad platform integration
-- Duration: 2 months
-- Team Size: 2 members
-- Role & Contribution: ERD design, ad API development (≥70%), third-party ad platform integration (100%)
-- Environment: TS, NestJS, TypeORM, BullJS, PgSQL, AWS ECS, AWS RDS, AWS ElastiCache
-- Details:
-  - Participated in ERD design including ad data models
-  - Developed APIs for placement ad exposure and operation
-  - Developed APIs for expert profile ad execution
-  - Integrated third-party ad platforms for ad exposure and click data collection
-- Key Achievements:
-  - Enabled in-service ad operation through placement and expert profile ad features
-  - Enabled ad performance data collection and utilization through third-party platform integration
+- **Period**: 2 months
+- **Role**: Ad data model and ERD co-design, ad API development, and third-party ad platform integration (team of 2)
+- **Tech**: TypeScript, NestJS, TypeORM, Bull, PostgreSQL, Amazon ECS, Amazon RDS, Amazon ElastiCache
+- **Details**:
+  - Built APIs for serving and managing ad placements and expert profile ads
+  - Collected impression and click data from third-party platforms
+- **Impact**:
+  - Supported both ad formats in the service
+  - Made impression and click metrics available for ad performance analysis
 
-### TypeScript Introduction and NestJS Migration
+### TypeScript Adoption and NestJS Migration
 
-- Purpose: Legacy system migration to TS-based NestJS for improved maintainability, scalability, and type safety
-- Duration: 6 months
-- Team Size: 2 members
-- Role & Contribution: ERD design, API development (≥70%), data migration script development (≥50%)
-- Environment: TS, NestJS, TypeORM, BullJS, PgSQL, AWS ECS, AWS RDS, AWS ElastiCache
-- Details:
-  - Analyzed legacy system and improved service module structure with type definitions
-  - Developed TypeORM Query Builder Wrapper for strong typing and query optimization
-  - Developed data migration scripts
-  - Introduced Redis-based cache layer for improved query performance and load balancing
-  - Optimized messaging system with async queue-based bulk sending
-  - Developed SDK for inter-service messaging with common interfaces
-  - Built Private NPM Registry for common module sharing
-  - Prototyped admin dashboard for system operation and monitoring
-- Key Achievements:
-  - Reduced API response time to under 100ms and increased concurrent users by 3x through Redis caching and API structure optimization
-  - Reduced runtime errors by 90% through enhanced type system
-  - Improved message processing performance through async queue-based bulk sending system
+- **Period**: 6 months
+- **Role**: ERD design, API development, data migration, and related scripting (team of 2)
+- **Tech**: TypeScript, NestJS, TypeORM, Bull, PostgreSQL, Redis, Amazon ECS, Amazon RDS, Amazon ElastiCache
+- **Details**:
+  - Analyzed the legacy system, defined types for each data model, and restructured service modules to make them easier to maintain and scale
+  - Built a strongly typed wrapper for TypeORM Query Builder, optimized queries, and distributed read load with Redis caching
+  - Consolidated bulk messaging on an asynchronous queue and built a shared interface and SDK for messaging between services
+  - Packaged shared modules and set up a private npm registry for code sharing across services
+  - Validated operations and monitoring features with an admin dashboard prototype
+- **Impact**:
+  - Cut API response times to 100ms or less and increased concurrent users by at least 3x by tuning Redis caching and queries, reducing cache misses, and restructuring APIs
+  - Strengthened typing and enforced API response types, cutting runtime errors by at least 90%, reducing client errors, and improving build-time error detection
+  - Improved message processing performance and service throughput with asynchronous bulk delivery

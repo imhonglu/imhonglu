@@ -1,44 +1,40 @@
-[Resume](../README.md) &gt; [SoftwareInLife](./5_softwareinlife.md)
+[Resume](../README.md) > SoftwareInLife | [한국어](./5_softwareinlife_kr.md)
 
 # SoftwareInLife
 
 - 2021-04-26 ~ 2021-11-12 (6 months)
-- Joined as FE developer, led a team of three, and designed and built a design system.
+- Led a three-person frontend team while designing and building a design system
 
-## Main Tech Stack
+## Tech Stack
 
-- TS, React, MobX, Emotion, Storybook, Lerna
+- TypeScript, JavaScript, React, MobX, Emotion, Storybook, Lerna
 
 ## Key Projects
 
-### Next-Generation ERP Project
+### Next-Generation ERP
 
-- Purpose: Development of next-generation ERP system with high maintainability and scalability based on client requirements
-- Duration: 6 months
-- Team Size: 3 members
-- Role & Contribution: Team lead and core architecture design, development 60% (type system and state management design, component library development)
-- Environment: TS, React, MobX, Emotion, Storybook, Lerna
-- Details:
-  - Analyzed existing JavaScript codebase and gradually introduced TypeScript
-  - Designed Lerna-based monorepo architecture and modularized packages
-  - Developed component library based on Storybook and established automated documentation
-  - Defined code review guidelines and introduced PR review process and pair programming
-  - Applied MVC pattern with MobX, separated frontend-backend dependencies, and ensured testability
-  - Developed type-safe Icon component library (SVG → WebFont → Type-supported components)
-- Key Achievements:
-  - Improved code quality and reduced refactoring costs through TypeScript adoption and PR review process enhancement
-  - Increased UI component reusability and improved development speed by 30% through design system implementation
+- **Period**: 6 months
+- **Role**: Frontend lead responsible for designing the core architecture, type system, and state management and building the component library (team of 3)
+- **Tech**: TypeScript, React, MobX, Emotion, Storybook, Lerna
+- **Details**:
+  - Analyzed the JavaScript codebase and phased in TypeScript
+  - Designed a modular Lerna monorepo to make the client's ERP system easier to maintain and scale
+  - Used MobX and MVC to decouple the frontend from the backend and simplify testing
+  - Built a Storybook component library and automated documentation
+  - Built a type-safe icon library (SVG -> web font -> typed components)
+  - Established code review guidelines and introduced PR reviews and pair programming
+- **Impact**:
+  - Reused more UI components from the design system, increasing development speed by 30%
+  - Improved code quality and cut refactoring costs by adopting TypeScript and refining PR reviews
 
-### React-based Teams Addon Performance Optimization
+### React-Based Teams Add-on Performance Optimization
 
-- Purpose: Performance optimization and loading speed improvement for client's Teams Addon
-- Duration: 1 week
-- Team Size: 1 member
-- Role & Contribution: Development 100%
-- Environment: JS, React
-- Details:
-  - Implemented component modularization and code splitting using React.lazy and Suspense
-  - Optimized image loading through lazy loading approach using Intersection Observer
-- Key Achievements:
-  - Reduced LCP (Largest Contentful Paint) time from over 5 seconds to under 200ms through React.lazy and image loading optimization
-  - Improved initial rendering speed and perceived performance through code splitting and lazy loading implementation
+- **Period**: 1 week
+- **Role**: Teams Add-on load time optimization for an external client (solo)
+- **Tech**: JavaScript, React
+- **Details**:
+  - Modularized React components and split code with React.lazy and Suspense
+  - Lazy-loaded images with Intersection Observer
+- **Impact**:
+  - Reduced Largest Contentful Paint (LCP) from at least 5 seconds to 200ms or less
+  - Improved initial rendering speed and perceived performance
