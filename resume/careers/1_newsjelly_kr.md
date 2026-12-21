@@ -13,11 +13,11 @@
 
 ### 데이터 시각화 솔루션 설치 및 유지보수
 
-- **기간**: 지속적
+- **기간**: 재직 기간 중 지속 수행
 - **역할**: 솔루션 설치·유지보수 및 기능 최적화 (1인, 기여 100%)
 - **기술**: Python, Django, Django REST framework, Gunicorn, MySQL, NGINX, AngularJS
 - **내용**:
-  - 기관별 요구사항에 맞춰 Django admin 기능 확장·표준화
+  - 기관별 요구 사항에 맞춰 Django admin 기능 확장·표준화
   - DBMS·CSV·Excel 데이터 소스용 통합 인터페이스 개발
   - IE8 등 구형 브라우저와 Chrome·Firefox 등 최신 브라우저 간 호환성 개선
 - **성과**:

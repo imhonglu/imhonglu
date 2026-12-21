@@ -3,7 +3,7 @@
 # QPLACE
 
 - 2025-04-22 ~ Present
-- Designing and building customer web apps, internal CMS, backend APIs, collaboration tools, and infrastructure for a commercial interior platform
+- Design and build the customer website, internal CMS, backend APIs, internal collaboration tools, and infrastructure for a commercial interior design platform
 
 ## Tech Stack
 
@@ -17,7 +17,7 @@
 
 - **Period**: 2026-10 ~ Present
 - **Role**: Full-stack design, development, and deployment automation lead
-- **Tech**: TypeScript, Hono, React 19, BlockNote, Yjs, Hocuspocus, PostgreSQL, pg-boss, Meilisearch, AWS
+- **Tech**: TypeScript, Hono, React 19, TanStack Router, BlockNote, Yjs, Hocuspocus, PostgreSQL, Drizzle ORM, pg-boss, Meilisearch, Vitest, Playwright, AWS
 - **Details**:
   - Built a TypeScript monorepo with a Hono API, a standalone worker, and a React 19 SPA/PWA with separate tracking of CRDT synchronization and confirmed database saves
   - Implemented asynchronous indexing and dead-letter queue (DLQ) retries with pg-boss and Meilisearch using a single PostgreSQL transaction for document updates, metadata, and job registration
@@ -25,7 +25,7 @@
   - Applied shared schemas and idempotency keys to the document automation API and CLI for service accounts
 - **Impact**:
   - Delivered a single internal platform for collaborative editing, search, and document automation from initial design through deployment
-  - Automated unit tests, end-to-end tests in Chromium and WebKit, and CLI-based deployments and smoke tests with AWS EC2, ECR, and SSM
+  - Automated unit tests, end-to-end tests in Chromium and WebKit, and CLI-based deployments and smoke tests with Amazon EC2, Amazon ECR, and AWS Systems Manager (SSM)
 
 ### Shared Valkey Read Cache and Explicit Kysely Transactions
 
@@ -39,15 +39,15 @@
   - Implemented cache invalidation on data changes and permission checks on every request, including cache hits
 - **Impact**:
   - Prevented side effects from failed commits across authentication, customer, CMS, and media APIs
-  - Applied a shared caching policy and regression tests for concurrency and failures to 80 read paths across the CMS and customer APIs
+  - Applied a shared caching policy and regression tests for concurrency and failures to 80 frequently used read paths across the CMS and customer APIs
 
 ### Migration to the v2 Platform and Retirement of the Legacy API
 
 - **Period**: 2025-04 ~ 2026-10
 - **Role**: Shared web, API, and test framework design, service migration, and legacy API retirement
-- **Tech**: TypeScript, Hono, `hono-ssr`, PostgreSQL, PGlite
+- **Tech**: TypeScript, Hono, `hono-ssr`, TanStack Router, PostgreSQL, Vitest, PGlite
 - **Details**:
-  - Built the v2 monorepo with a Hono server-side rendering library (`hono-ssr`) and shared libraries for authentication, database access, and pagination
+  - Designed and built the v2 monorepo with a Hono server-side rendering library (`hono-ssr`) and shared libraries for authentication, database access, and pagination
   - Designed a shared `TestBed` for reusable authenticated client setup and PGlite test database initialization
   - Maintained redirects and a compatibility proxy during migration of the customer website, internal CMS, and domain APIs
   - Migrated identified legacy API consumers to v2 after per-service compatibility checks
@@ -55,7 +55,7 @@
   - Simplified operations and maintenance through retirement of the legacy API server, dedicated proxy, and deployment configuration
   - Standardized PGlite integration testing across service APIs
 
-### Asynchronous Search Indexing and Zero-Downtime Reindexing
+### Asynchronous Search Indexing and Zero-Downtime Reindexing Platform
 
 - **Period**: 2026-08 ~ Present
 - **Role**: Shared search library, asynchronous consumer, and reindexing CLI design and implementation
@@ -72,7 +72,7 @@
 ### Monorepo CI/CD Optimization and Self-Hosted Git Infrastructure
 
 - **Period**: 2026-07 ~ 2026-12
-- **Role**: Monorepo CI automation and self-hosted GitLab and Runner infrastructure setup
+- **Role**: Monorepo CI automation and self-hosted GitLab and GitLab Runner infrastructure setup
 - **Tech**: GitLab EE, GitLab Runner, Docker Compose, Colima, Tailscale, Amazon S3, AWS IAM, mise, Oxlint, Knip
 - **Details**:
   - Configured a CI matrix with separate unit, integration, and E2E test runs for affected projects only
@@ -80,19 +80,19 @@
   - Deployed GitLab EE via Docker Compose and Colima with private Tailscale access only and a shared GitLab Runner on a dedicated VM
   - Implemented daily S3 backups with least-privilege IAM permissions and integrity checks using SHA-256 checksums and manifests
 - **Impact**:
-  - Ran 12,374 tests in 13 minutes 41 seconds on a dedicated Runner VM (4 vCPUs, 10 GiB of memory) without running out of memory
-  - Standardized backup, integrity verification, and automated upgrade procedures in code with preflight checks and 35 regression test scenarios for backups and upgrades
+  - Ran 12,374 tests in 13 minutes 41 seconds on a dedicated GitLab Runner VM (4 vCPUs, 10 GiB of memory) without running out of memory
+  - Standardized backup, integrity verification, and automated upgrade procedures in code with preflight checks and authored 35 regression test scenarios for backups and upgrades
 
 ### Internal Design System and Customer Community Redesign
 
 - **Period**: 2025-07 ~ 2026-12
-- **Role**: UI development for the design system, shared React libraries, customer website, and CMS
+- **Role**: Design system and shared React library development, plus UI development for the customer website and internal CMS
 - **Tech**: React, Tailwind CSS, Base UI, Storybook, TanStack Query
 - **Details**:
   - Built design tokens and shared components including Form, Dialog, Menu, Select, and Listbox
   - Redesigned category search and filters, posts, comments, replies, and mentions in the customer community
-  - Removed the search engine dependency from comment retrieval with synchronized TanStack Query caching
-  - Built the first internal CMS screens for member and banner management
+  - Removed the search engine dependency from comment retrieval and improved TanStack Query cache synchronization
+  - Built member and banner management screens for the early internal CMS
 - **Impact**:
   - Improved keyboard accessibility and compatibility across Safari, iOS, and Android
   - Applied the shared design system with Storybook documentation and browser-based component tests across the customer website, internal CMS, and chat UI

@@ -13,18 +13,18 @@
 
 ### Data Visualization Solution Installation and Maintenance
 
-- **Period**: Ongoing
+- **Period**: Throughout employment
 - **Role**: Solution installation, maintenance, and feature optimization (solo, 100%)
 - **Tech**: Python, Django, Django REST framework, Gunicorn, MySQL, NGINX, AngularJS
 - **Details**:
-  - Extended and standardized Django admin features to meet each institution’s requirements
+  - Extended and standardized Django admin features to meet each institution's requirements
   - Built a unified interface for DBMS, CSV, and Excel data sources
   - Improved compatibility across legacy and modern browsers, including IE8, Chrome, and Firefox
 - **Impact**:
   - Deployed the data visualization solution at public institutions and stabilized operations
   - Increased solution usage through improvements in user experience (UX) and system stability
 
-### Bash-based CLI Tool Development
+### Bash-Based CLI Tool Development
 
 - **Period**: 2 months
 - **Role**: CLI tool development (solo, 100%)

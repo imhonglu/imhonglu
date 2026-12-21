@@ -3,7 +3,7 @@
 # SaveTax
 
 - 2017-08-07 ~ 2018-11-23 (1 year 3 months)
-- Joined as an early developer and led development of a tax management app prototype and internal tools
+- Joined as an early developer and developed a tax advisory app prototype and internal tools
 
 ## Tech Stack
 
@@ -22,17 +22,17 @@
 - **Impact**:
   - Automated repetitive simulations with user action scripts
 
-### Tax Agency App Prototype Development (POC Phase)
+### Tax Advisory App Prototype Development (POC Phase)
 
 - **Period**: 4 months
 - **Role**: Prototype design and development (solo, 100%)
 - **Tech**: React Native, styled-components, NativeBase, MobX, Sendbird, Express, Sequelize, MariaDB, NGINX, Amazon EC2
 - **Details**:
-  - Designed the application data models and entity-relationship diagram (ERD) and built RESTful APIs with JWT authentication
+  - Modeled the app's data, created an entity-relationship diagram (ERD), and designed and implemented RESTful APIs with JWT authentication
   - Implemented MobX state management and dynamic routing in the React Native app
   - Integrated the Sendbird SDK for real-time chat
 - **Impact**:
-  - Completed a proof of concept (POC) for tax consultations and document sharing between tax accountants and clients
+  - Completed a proof of concept (POC) for a tax advisory app that supports tax consultations and document sharing between tax accountants and clients
 
 ### Company Website Development
 
@@ -45,4 +45,4 @@
   - Abstracted parallax scrolling into a reusable container component across pages
   - Optimized bundles with webpack code splitting and set up automated static website hosting on Amazon S3
 - **Impact**:
-  - Launched and operated the corporate website for company information and media content
+  - Launched and operated a responsive company website featuring company information and media content
