@@ -3,7 +3,7 @@
 # Aha&Company
 
 - 2021-11-15 ~ 2024-08-20 (2 years 9 months)
-- Designed backend systems and built APIs and core shared features
+- Designed backend systems and built APIs and core shared features for a service with at least 10 million monthly active users
 
 ## Tech Stack
 
@@ -83,7 +83,7 @@
 ### TypeScript Adoption and NestJS Migration
 
 - **Period**: 6 months
-- **Role**: ERD design, API development, data migration, and migration scripting (team of 2)
+- **Role**: ERD design, API development, data migration, and related scripting (team of 2)
 - **Tech**: TypeScript, NestJS, TypeORM, Bull, PostgreSQL, Redis, Amazon ECS, Amazon RDS, Amazon ElastiCache
 - **Details**:
   - Analyzed the legacy system, defined types for each data model, and restructured service modules to make them easier to maintain and scale
@@ -92,6 +92,6 @@
   - Packaged shared modules and set up a private npm registry for code sharing across services
   - Validated operations and monitoring features with an admin dashboard prototype
 - **Impact**:
-  - Cut API response times to 100ms or less and supported at least 3x as many concurrent users by tuning Redis caching and queries, reducing cache misses, and restructuring APIs
+  - Cut API response times to 100ms or less and increased concurrent users by at least 3x by tuning Redis caching and queries, reducing cache misses, and restructuring APIs
   - Strengthened typing and enforced API response types, cutting runtime errors by at least 90%, reducing client errors, and improving build-time error detection
   - Improved message processing performance and service throughput with asynchronous bulk delivery

@@ -17,8 +17,8 @@
 - **Role**: Library design and development (solo)
 - **Tech**: Python, Android Debug Bridge (ADB)
 - **Details**:
-  - Simulated screen taps and text input with ADB commands
-  - Scripted user actions for reuse across simulation scenarios
+  - Simulated user text input based on a virtual keyboard layout
+  - Modularized ADB scroll, touch, and text input events for reuse across test scenarios
 - **Impact**:
   - Automated repetitive simulations with user action scripts
 
@@ -39,7 +39,7 @@
 - **Role**: Website design and development (solo)
 - **Tech**: React, styled-components, React Helmet, webpack, Amazon S3
 - **Details**:
-  - Designed and built a responsive UI and reusable components for the company website
+  - Designed and built a responsive UI and reusable components including Carousel, Vimeo and YouTube video embedding, and Parallax Scroll
   - Optimized bundles with webpack code splitting and automated static website hosting on Amazon S3
 - **Impact**:
   - Launched and operated a responsive website featuring company information and media content

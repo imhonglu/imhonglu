@@ -66,7 +66,7 @@
   - Moved indexing jobs from the API to a standalone BullMQ consumer
   - Built a reindexing CLI that initializes index aliases, pins snapshots, and checks Valkey to confirm the candidate index is ready before switching to it
 - **Impact**:
-  - Routed all search index writes through one asynchronous consumer
+  - Routed Elasticsearch search index writes through one asynchronous consumer
   - Established a process for swapping indexes atomically without interrupting searches
 
 ### Monorepo CI/CD Optimization and Self-Hosted Git Infrastructure

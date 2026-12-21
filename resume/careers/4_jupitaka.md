@@ -14,7 +14,7 @@
 ### Next-Generation App Development
 
 - **Period**: 9 months
-- **Role**: Frontend lead, core architecture design, and design and implementation of the monorepo and state management (team of 2)
+- **Role**: Frontend team lead, core architecture, monorepo, and state management design and implementation (team of 2)
 - **Tech**: TypeScript, React, React Native, MobX, Emotion, Storybook, Lerna
 - **Details**:
   - Defined requirements during planning and designed a scalable, maintainable app
