@@ -1,8 +1,22 @@
-# 안녕하세요 👋
+# Jung Beom-Ku
 
-8년차 개발자입니다. Typescript를 주로 사용하며, [아하(a-ha)](https://www.a-ha.io/)에서 백엔드를 담당했습니다.  
-현재는 오픈소스 프로젝트 [@imhonglu/new-wheels](https://github.com/imhonglu/new-wheels)를 개발하고 있습니다.
+Software engineer since 2016.
 
-새로운 팀을 찾고 있습니다.  
-읽어주셔서 감사합니다.  
-[이력서 바로가기](./resume/README_KR.md)
+I build type-safe backend systems and web applications with TypeScript.
+I also work on libraries and tools that improve the developer experience (DX).
+
+2016년부터 소프트웨어를 개발해 온 개발자입니다.
+TypeScript로 타입 안전성을 갖춘 백엔드와 웹 애플리케이션을 만들고, 개발자 경험을 개선하는 도구를 개발합니다.
+
+## Public projects
+
+- [@imhonglu/new-wheels](https://github.com/imhonglu/new-wheels) — Type-safe TypeScript library monorepo (JSON Schema Draft 2020-12, RFC formatters, pattern builder, utilities)
+- [agent-skills](https://github.com/imhonglu/agent-skills) — Reusable coding agent skills distributed via `npx skills`
+- [sticky-memo](https://github.com/imhonglu/sticky-memo) — Windows native multi-window sticky notes app built with Rust & GPUI
+- [project-template](https://github.com/imhonglu/project-template) — pnpm + TypeScript monorepo template
+
+## Links
+
+[Blog](https://imhonglu.github.io/) · [LinkedIn](https://www.linkedin.com/in/imhonglu/)
+
+Resume · [English](./resume/README.md) · [한국어](./resume/README_KR.md)

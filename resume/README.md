@@ -2,28 +2,20 @@
 
 # Jung Beom-Ku
 
-## Personal Information
-
-- Date of Birth: December 13, 1991  
-- Gender: Male  
-
 ## About Me
 
-Hello,
+I've been a software engineer since 2016. I focus on building type-safe backend systems and web applications with TypeScript and improving the developer experience.
 
-I am an experienced developer with 8 years in software development, specializing in TypeScript to build efficient and maintainable systems.
+At [Aha](https://www.a-ha.io/), I designed and built APIs serving over 10 million monthly active users and introduced end-to-end testing to improve reliability.
 
-Previously, I worked as a backend developer at [Aha(a-ha)](https://www.a-ha.io/), where I designed and built API services supporting over 10 million monthly active users (MAU). I also introduced E2E testing, significantly improving service quality and stability, which enhanced both development efficiency and platform reliability.
-
-Currently, I am developing [@imhonglu/json-schema](https://github.com/imhonglu/new-wheels/blob/main/libs/json-schema/README_KR.md), a JSON Schema 2020-12 Draft implementation.
-
-This project combines runtime data validation with TypeScript type inference, enabling developers to leverage JSON Schema more safely and intuitively.
+My [new-wheels](https://github.com/imhonglu/new-wheels) monorepo includes [@imhonglu/json-schema](https://github.com/imhonglu/new-wheels/blob/main/libs/json-schema/README.md), a JSON Schema Draft 2020-12 implementation that combines runtime validation with TypeScript type inference.
+I also develop [agent-skills](https://github.com/imhonglu/agent-skills), a collection of reusable coding agent skills, and [sticky-memo](https://github.com/imhonglu/sticky-memo), a native Windows sticky notes app built with Rust and GPUI.
 
 ## Work Experience
 
 | Company | Position | Employment Period | Duration | Details |
 | --- | --- | --- | --- | --- |
-| Aha&Company | Backend | 2021-11-15 ~ 2024-08-20 | 2 years 7 months | [View More](./careers/6_ahancompany.md) |
+| Aha&Company | Backend | 2021-11-15 ~ 2024-08-20 | 2 years 9 months | [View More](./careers/6_ahancompany.md) |
 | SoftwareInLife | FE Lead | 2021-04-26 ~ 2021-11-12 | 6 months | [View More](./careers/5_softwareinlife.md) |
 | Jupitaka | FE Lead | 2020-07-01 ~ 2021-04-05 | 9 months | [View More](./careers/4_jupitaka.md) |
 | BrainCrew | Fullstack | 2018-12-10 ~ 2020-07-01 | 1 year 6 months | [View More](./careers/3_braincrew.md) |

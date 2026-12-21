@@ -2,7 +2,7 @@
 
 # Aha&Company
 
-- 2021-11-15 ~ 2024-08-20 (2 years 7 months)
+- 2021-11-15 ~ 2024-08-20 (2 years 9 months)
 - Designed backend systems and developed API services and core common features.
 
 ## Main Tech Stack

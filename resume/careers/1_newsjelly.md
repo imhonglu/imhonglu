@@ -2,7 +2,7 @@
 
 # NewsJelly
 
-- 2016-09-08 ~ 2017-08-01 (11 months)
+- 2016-09-08 ~ 2017-08-01 (10 months)
 - Joined as a solution engineer, responsible for data visualization solution deployment and automation.
 
 ## Main Tech Stack
