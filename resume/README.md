@@ -4,17 +4,10 @@
 
 ## Summary
 
-I'm a full-stack and platform engineer with experience building web applications and backend systems since 2016.
-I led frontend teams and later designed backend architecture for [Aha](https://www.a-ha.io/), a platform with at least 10 million monthly active users.
-I now work on product development and platform engineering at [QPLACE](https://www.qplace.kr/).
+I'm a full-stack and platform engineer building web applications and backend systems since 2016.
+At [QPLACE](https://www.qplace.kr/), I work on product development, shared libraries, and deployment infrastructure.
+Previously, I led frontend teams and designed the backend architecture for [Aha](https://www.a-ha.io/), a platform with at least 10 million monthly active users.
 I focus on simplifying legacy systems, strengthening type safety with TypeScript, and automating testing and deployment.
-
-## Selected Highlights
-
-- Migrated QPLACE services to the v2 platform, standardized integration testing with PGlite, and simplified operations by retiring the legacy API server and its dedicated proxy
-- Prevented external side effects on failed commits with explicit Kysely transactions at QPLACE, applied a shared Valkey `xFetch` cache to **80** frequently used read paths across the CMS and customer APIs, and ran **12,374 tests in 13 minutes 41 seconds** on a dedicated GitLab Runner VM
-- Reduced runtime errors **by at least 90%** by migrating Aha's backend to TypeScript and NestJS, used Redis caching and query optimization to cut API response times to **100ms or less** and support **at least 3x** as many concurrent users, and achieved **at least 95% E2E test coverage** by mocking third-party services
-- Led frontend teams at SoftwareInLife and Jupitaka, improved development speed by **30%** with Lerna monorepos and Storybook design systems, and cut LCP for a React Teams Add-on at SoftwareInLife from **at least 5 seconds to 200ms or less**
 
 ## Core Skills
 
