@@ -4,10 +4,17 @@
 
 ## Summary
 
-I've worked as a full-stack and backend engineer since 2016, building web applications and backend systems.
-At [QPLACE](https://www.qplace.kr/), my work spans full-stack development and platform engineering for the customer website, internal CMS, backend APIs, shared libraries, and deployment infrastructure.
-Previously, I designed and built backend APIs for [Aha](https://www.a-ha.io/), a platform with at least 10 million monthly active users, and introduced end-to-end testing to improve service reliability and development efficiency.
-I focus on type safety in TypeScript and on automating tests and deployments.
+I'm a full-stack and platform engineer with experience building web applications and backend systems since 2016.
+I led frontend teams and later designed backend architecture for [Aha](https://www.a-ha.io/), a platform with at least 10 million monthly active users.
+I now work on product development and platform engineering at [QPLACE](https://www.qplace.kr/).
+I focus on simplifying legacy systems, strengthening type safety with TypeScript, and automating testing and deployment.
+
+## Selected Highlights
+
+- Migrated QPLACE services to the v2 platform, standardized integration testing with PGlite, and simplified operations by retiring the legacy API server and its dedicated proxy
+- Prevented external side effects on failed commits with explicit Kysely transactions at QPLACE, applied a shared Valkey `xFetch` cache to **80** frequently used read paths across the CMS and customer APIs, and ran **12,374 tests in 13 minutes 41 seconds** on a dedicated GitLab Runner VM
+- Reduced runtime errors **by at least 90%** by migrating Aha's backend to TypeScript and NestJS, used Redis caching and query optimization to cut API response times to **100ms or less** and support **at least 3x** as many concurrent users, and achieved **at least 95% E2E test coverage** by mocking third-party services
+- Led frontend teams at SoftwareInLife and Jupitaka, improved development speed by **30%** with Lerna monorepos and Storybook design systems, and cut LCP for a React Teams Add-on at SoftwareInLife from **at least 5 seconds to 200ms or less**
 
 ## Core Skills
 
@@ -34,9 +41,7 @@ I focus on type safety in TypeScript and on automating tests and deployments.
 - [agent-skills](https://github.com/imhonglu/agent-skills) — Reusable coding agent skills distributed via `npx skills`
 - [sticky-memo](https://github.com/imhonglu/sticky-memo) — Native Windows sticky notes app with multi-window support, built with Rust and GPUI
 
-## Additional Information
+## Background
 
 - ROK Army System Operation Officer (2011 ~ 2015)
 - Gunja Technical High School, Department of Electronics (2007 ~ 2010)
-  - Founding member of the Computer Information & Communication Skills Club
-  - Awarded at the 2009 Gyeonggi-do Regional Skills Competition

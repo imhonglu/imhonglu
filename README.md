@@ -1,13 +1,12 @@
 # Jung Beom-Ku
 
-I've been building web applications and backend systems since 2016.
+Full-stack and platform engineer building web applications and backend systems since 2016.
+At [QPLACE](https://www.qplace.kr/), I work on product development and platform engineering.
+I simplify legacy systems, strengthen type safety with TypeScript, and automate testing and deployment.
 
-At [QPLACE](https://www.qplace.kr/), I develop full-stack services and the TypeScript libraries they share.
-I focus on type safety, automated testing, and tools for developers.
-
-2016년부터 웹 애플리케이션과 백엔드 시스템을 개발해 왔습니다.
-현재 [큐플레이스(QPLACE)](https://www.qplace.kr/)에서 풀스택 서비스와 여러 서비스가 함께 쓰는 TypeScript 라이브러리를 개발합니다.
-타입 안전성, 테스트 자동화, 개발자 도구에 집중합니다.
+2016년부터 웹 애플리케이션과 백엔드 시스템을 개발해 온 풀스택·플랫폼 엔지니어입니다.
+현재 [큐플레이스(QPLACE)](https://www.qplace.kr/)에서 제품 개발과 플랫폼 엔지니어링을 담당합니다.
+레거시 시스템을 단순화하고 TypeScript로 타입 안전성을 높이며 테스트·배포를 자동화합니다.
 
 ## Public Projects
 

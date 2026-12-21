@@ -14,12 +14,11 @@
 ### Data Visualization Solution Installation and Maintenance
 
 - **Period**: Throughout employment
-- **Role**: Solution installation, maintenance, and feature optimization (solo, 100%)
+- **Role**: Solution installation, maintenance, and feature optimization (solo)
 - **Tech**: Python, Django, Django REST framework, Gunicorn, MySQL, NGINX, AngularJS
 - **Details**:
-  - Extended and standardized Django admin features to meet each institution's requirements
-  - Built a unified interface for DBMS, CSV, and Excel data sources
-  - Improved compatibility across legacy and modern browsers, including IE8, Chrome, and Firefox
+  - Extended Django admin to meet public institutions' requirements and built a unified interface for DBMS, CSV, and Excel data sources
+  - Improved compatibility across legacy and modern browsers
 - **Impact**:
   - Deployed the data visualization solution at public institutions and stabilized operations
   - Increased solution usage through improvements in user experience (UX) and system stability
@@ -27,13 +26,11 @@
 ### Bash-Based CLI Tool Development
 
 - **Period**: 2 months
-- **Role**: CLI tool development (solo, 100%)
+- **Role**: CLI tool development (solo)
 - **Tech**: Vagrant, Bash
 - **Details**:
-  - Developed a unified on-premises deployment script for enterprise Linux environments including RHEL 5-7 and Ubuntu 10-12
-  - Automated installation and configuration of Python 2.7, MySQL 5.x, and NGINX
-  - Built a virtual test environment with Vagrant and conducted field tests
-  - Improved dependency bundling and distribution for offline environments and minimal installations
+  - Developed a Bash script to automate installation of Python, Django, MySQL, and NGINX dependencies in offline RHEL and Ubuntu environments
+  - Checked for installation errors in Vagrant test environments and during field tests
 - **Impact**:
   - Reduced installation time and ensured consistent deployments through deployment automation and standardized installation environments
   - Improved system stability by reducing deployment and installation errors
