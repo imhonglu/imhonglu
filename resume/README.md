@@ -2,25 +2,37 @@
 
 # Jung Beom-Ku
 
-## About Me
+## Summary
 
-I've been a software engineer since 2016. I focus on building type-safe backend systems and web applications with TypeScript and improving the developer experience.
+I've worked as a full-stack and backend engineer since 2016, building web applications and backend systems.
+At [QPLACE](https://www.qplace.kr/), my work spans full-stack development and platform engineering, from the customer website and CMS to shared API libraries and deployment infrastructure.
+Previously, I designed and built backend APIs for [Aha](https://www.a-ha.io/), a platform with over 10 million monthly active users, and introduced end-to-end testing.
+I focus on type safety in TypeScript and on automating tests and deployments.
 
-At [Aha](https://www.a-ha.io/), I designed and built APIs serving over 10 million monthly active users and introduced end-to-end testing to improve reliability.
+## Core Skills
 
-My [new-wheels](https://github.com/imhonglu/new-wheels) monorepo includes [@imhonglu/json-schema](https://github.com/imhonglu/new-wheels/blob/main/libs/json-schema/README.md), a JSON Schema Draft 2020-12 implementation that combines runtime validation with TypeScript type inference.
-I also develop [agent-skills](https://github.com/imhonglu/agent-skills), a collection of reusable coding agent skills, and [sticky-memo](https://github.com/imhonglu/sticky-memo), a native Windows sticky notes app built with Rust and GPUI.
+- **Languages & Runtimes**: TypeScript, JavaScript, Python, Bash
+- **Backend & Data**: Hono, NestJS, Kysely, Drizzle ORM, TypeORM, PostgreSQL, Valkey, Redis, Elasticsearch, Meilisearch, BullMQ, pg-boss
+- **Frontend & UI**: React, React Native, TanStack Router, TanStack Query, Tailwind CSS, Base UI, Storybook
+- **Infrastructure, Testing & CI/CD**: AWS, Docker Compose, GitLab Runner, Vitest, Playwright, PGlite, Nx
 
 ## Work Experience
 
-| Company | Position | Employment Period | Duration | Details |
-| --- | --- | --- | --- | --- |
-| Aha&Company | Backend | 2021-11-15 ~ 2024-08-20 | 2 years 9 months | [View More](./careers/6_ahancompany.md) |
-| SoftwareInLife | FE Lead | 2021-04-26 ~ 2021-11-12 | 6 months | [View More](./careers/5_softwareinlife.md) |
-| Jupitaka | FE Lead | 2020-07-01 ~ 2021-04-05 | 9 months | [View More](./careers/4_jupitaka.md) |
-| BrainCrew | Fullstack | 2018-12-10 ~ 2020-07-01 | 1 year 6 months | [View More](./careers/3_braincrew.md) |
-| SaveTax | Fullstack | 2017-08-07 ~ 2018-11-23 | 1 year 3 months | [View More](./careers/2_savetax.md) |
-| NewsJelly | Fullstack | 2016-09-08 ~ 2017-08-01 | 10 months | [View More](./careers/1_newsjelly.md) |
+| Company | Position | Employment Period | Duration | Focus | Details |
+| --- | --- | --- | --- | --- | --- |
+| QPLACE | Fullstack | 2025-04-22 ~ Present | Current | v2 migration · Real-time collaboration platform · Search and caching · CI infrastructure | [Details](./careers/7_qplace.md) |
+| Aha&Company | Backend | 2021-11-15 ~ 2024-08-20 | 2 years 9 months | APIs for 10M+ MAU · NestJS migration · Nx monorepo · E2E testing | [Details](./careers/6_ahancompany.md) |
+| SoftwareInLife | FE Lead | 2021-04-26 ~ 2021-11-12 | 6 months | Frontend leadership for a next-generation ERP · Design system · LCP optimization | [Details](./careers/5_softwareinlife.md) |
+| Jupitaka | FE Lead | 2020-07-01 ~ 2021-04-05 | 9 months | Next-generation app architecture · Lerna monorepo · Design system | [Details](./careers/4_jupitaka.md) |
+| BrainCrew | Fullstack | 2018-12-10 ~ 2020-07-01 | 1 year 6 months | Education and newsletter platform launches · AWS CI/CD | [Details](./careers/3_braincrew.md) |
+| SaveTax | Fullstack | 2017-08-07 ~ 2018-11-23 | 1 year 3 months | Tax advisory app proof of concept · Company website · ADB automation tools | [Details](./careers/2_savetax.md) |
+| NewsJelly | Solution Engineer | 2016-09-08 ~ 2017-08-01 | 10 months | Data visualization deployments · Linux deployment automation via CLI | [Details](./careers/1_newsjelly.md) |
+
+## Public Projects
+
+- [@imhonglu/new-wheels](https://github.com/imhonglu/new-wheels/blob/main/README.md) — A TypeScript monorepo that includes [@imhonglu/json-schema](https://github.com/imhonglu/new-wheels/blob/main/libs/json-schema/README.md), a JSON Schema Draft 2020-12 implementation with runtime validation and type inference.
+- [agent-skills](https://github.com/imhonglu/agent-skills/blob/main/README.md) — Reusable coding agent skills available through `npx skills`
+- [sticky-memo](https://github.com/imhonglu/sticky-memo/blob/main/README.md) — A native, multi-window sticky notes app for Windows built with Rust and GPUI
 
 ## Additional Information
 

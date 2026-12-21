@@ -1,19 +1,19 @@
 # Jung Beom-Ku
 
-Software engineer since 2016.
+I've been building web applications and backend systems since 2016.
 
-I build type-safe backend systems and web applications with TypeScript.
-I also work on libraries and tools that improve the developer experience (DX).
+At [QPLACE](https://www.qplace.kr/), I develop full-stack services and the TypeScript libraries they share.
+I focus on type safety, automated testing, and tools for developers.
 
-2016년부터 소프트웨어를 개발해 온 개발자입니다.
-TypeScript로 타입 안전성을 갖춘 백엔드와 웹 애플리케이션을 만들고, 개발자 경험을 개선하는 도구를 개발합니다.
+2016년부터 웹 애플리케이션과 백엔드 시스템을 개발해 왔습니다.
+현재 [큐플레이스(QPLACE)](https://www.qplace.kr/)에서 풀스택 서비스와 여러 서비스가 함께 쓰는 TypeScript 라이브러리를 개발합니다.
 
 ## Public projects
 
-- [@imhonglu/new-wheels](https://github.com/imhonglu/new-wheels) — Type-safe TypeScript library monorepo (JSON Schema Draft 2020-12, RFC formatters, pattern builder, utilities)
+- [@imhonglu/new-wheels](https://github.com/imhonglu/new-wheels) — TypeScript libraries for JSON Schema validation, RFC formatting, and pattern building
 - [agent-skills](https://github.com/imhonglu/agent-skills) — Reusable coding agent skills distributed via `npx skills`
-- [sticky-memo](https://github.com/imhonglu/sticky-memo) — Windows native multi-window sticky notes app built with Rust & GPUI
-- [project-template](https://github.com/imhonglu/project-template) — pnpm + TypeScript monorepo template
+- [sticky-memo](https://github.com/imhonglu/sticky-memo) — A native, multi-window sticky notes app for Windows built with Rust and GPUI
+- [project-template](https://github.com/imhonglu/project-template) — A pnpm and TypeScript monorepo template
 
 ## Links
 
