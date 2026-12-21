@@ -12,8 +12,8 @@ I focus on type safety, automated testing, and tools for developers.
 
 - [@imhonglu/new-wheels](https://github.com/imhonglu/new-wheels) — TypeScript libraries for JSON Schema validation, RFC formatting, and pattern building
 - [agent-skills](https://github.com/imhonglu/agent-skills) — Reusable coding agent skills distributed via `npx skills`
-- [sticky-memo](https://github.com/imhonglu/sticky-memo) — A native, multi-window sticky notes app for Windows built with Rust and GPUI
-- [project-template](https://github.com/imhonglu/project-template) — A pnpm and TypeScript monorepo template
+- [sticky-memo](https://github.com/imhonglu/sticky-memo) — Native Windows sticky notes app with multi-window support, built with Rust and GPUI
+- [project-template](https://github.com/imhonglu/project-template) — Monorepo template for pnpm and TypeScript
 
 ## Links
 

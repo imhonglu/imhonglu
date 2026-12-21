@@ -30,13 +30,13 @@ TypeScript로 타입 안전성을 높이고 테스트와 배포를 자동화하�
 
 ## 공개 프로젝트
 
-- [@imhonglu/new-wheels](https://github.com/imhonglu/new-wheels) — TypeScript 라이브러리 모노레포. [@imhonglu/json-schema](https://github.com/imhonglu/new-wheels/blob/main/libs/json-schema/README_KR.md)는 JSON Schema Draft 2020-12 기반 런타임 검증과 타입 추론을 지원합니다.
+- [@imhonglu/new-wheels](https://github.com/imhonglu/new-wheels) — JSON Schema Draft 2020-12 기반 런타임 검증과 타입 추론을 지원하는 [@imhonglu/json-schema](https://github.com/imhonglu/new-wheels/blob/main/libs/json-schema/README_KR.md)를 포함한 TypeScript 라이브러리 모노레포
 - [agent-skills](https://github.com/imhonglu/agent-skills) — `npx skills`로 설치할 수 있는 코딩 에이전트용 스킬 모음
 - [sticky-memo](https://github.com/imhonglu/sticky-memo) — Rust와 GPUI로 만든 다중 창 지원 Windows 네이티브 메모 앱
 
 ## 기타
 
-- 육군 체계운용담당관 (2011 ~ 2015)  
-- 군자공업고등학교 전자과 (2007 ~ 2010)  
-  - 컴퓨터 정보통신 기능반 창설 멤버  
-  - 2009년 경기도 지방기능경기대회 입상  
+- 육군 체계운용담당관 (2011 ~ 2015)
+- 군자공업고등학교 전자과 (2007 ~ 2010)
+  - 컴퓨터 정보통신 기능반 창설 멤버
+  - 2009년 경기도 지방기능경기대회 입상

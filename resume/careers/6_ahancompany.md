@@ -3,83 +3,94 @@
 # Aha&Company
 
 - 2021-11-15 ~ 2024-08-20 (2 years 9 months)
-- Designed backend systems and developed API services and shared features.
+- Designed backend systems and developed API services and core shared features
 
 ## Tech Stack
 
-- TypeScript, NestJS, TypeORM, BullJS, PostgreSQL, Nx, OpenAPI, AWS ECS, AWS RDS, AWS ElastiCache
+- TypeScript, NestJS, TypeORM, Bull, PostgreSQL, Nx, OpenAPI, Amazon ECS, Amazon RDS, Amazon ElastiCache
 
 ## Key Projects
 
 ### Nx Monorepo Adoption and Codebase Improvements
 
 - **Period**: 10 months
-- **Role**: Designed the Monorepo architecture and developed shared modules and APIs (team of 4, ≥70% contribution)
-- **Tech**: TypeScript, NestJS, TypeORM, BullJS, PostgreSQL, Nx, OpenAPI, AWS ECS, AWS RDS, AWS ElastiCache
+- **Role**: Monorepo architecture, shared modules, and API development (team of 4, ≥70%)
+- **Tech**: TypeScript, NestJS, TypeORM, Bull, PostgreSQL, Nx, OpenAPI, Amazon ECS, Amazon RDS, Amazon ElastiCache
 - **Details**:
-  - Unified the codebase with Nx, modularized services, implemented shared features, and designed the ERD
-  - Optimized caching with `xFetch` and built a mapping layer between the cache and DBMS
+  - Unified the codebase in an Nx monorepo with modular services and shared features
+  - Designed the ERD and built a mapping layer between the cache and the DBMS
+  - Optimized the caching strategy with `xFetch`
   - Built a transpiler to automate API SDK generation and distribution from OpenAPI specifications
   - Introduced E2E tests with third-party service mocks and strengthened type checks for core business logic
 - **Impact**:
-  - Achieved over 95% E2E test coverage and minimized runtime errors
-  - Reduced API response times and improved data processing efficiency through caching
-  - Streamlined frontend and backend collaboration with automated SDK delivery and improved code safety and productivity with stricter types
+  - Achieved over 95% E2E test coverage, minimized runtime errors, and improved code safety and developer productivity with stricter type checks
+  - Reduced API response times and improved data processing efficiency through cache optimization
+  - Streamlined frontend and backend collaboration by automating SDK generation and distribution
 
 ### Offerwall Advertising
 
 - **Period**: 2 months
-- **Role**: Designed ad data processing and built the APIs and reward system (1 developer, 100% contribution)
-- **Tech**: TypeScript, NestJS, TypeORM, BullJS, PostgreSQL, AWS ECS, AWS RDS, AWS ElastiCache
+- **Role**: Ad data processing design, API and reward system development (solo, 100%)
+- **Tech**: TypeScript, NestJS, TypeORM, Bull, PostgreSQL, Amazon ECS, Amazon RDS, Amazon ElastiCache
 - **Details**:
   - Designed the ERD and built RESTful APIs for ad transactions and rewards
-  - Synchronized ad events through a Redis buffer, applied composite indexes, and validated transaction data
-  - Integrated token prices into reward confirmation logic
+  - Synchronized ad events through a Redis buffer
+  - Validated ad transaction data and applied composite indexes
+  - Implemented reward confirmation logic based on token price fluctuations
 - **Impact**:
-  - Reduced API response times and system load while handling more concurrent requests
-  - Improved reward accuracy by accounting for token price fluctuations
+  - Reduced API response times, lowered system load, and increased concurrent request throughput with a Redis buffer
+  - Improved reward accuracy with token price data
 
 ### Expert Homepages and Consultations
 
 - **Period**: 6 months
-- **Role**: Co-designed the ERD, built APIs (≥90%), and developed the third-party consultation SDK (100%) on a team of 2
-- **Tech**: TypeScript, NestJS, TypeORM, BullJS, PostgreSQL, AWS ECS, AWS RDS, AWS ElastiCache
+- **Role**: ERD co-design, API development, and SDK development for third-party consultation APIs (team of 2, API ≥90% · SDK 100%)
+- **Tech**: TypeScript, NestJS, TypeORM, Bull, PostgreSQL, Amazon ECS, Amazon RDS, Amazon ElastiCache
 - **Details**:
-  - Designed and built RESTful APIs to store and retrieve expert profiles and consultation records
-  - Built an internal SDK from OpenAPI specifications and unified request and response models with type-safe wrappers
-- **Impact**: Enabled expert homepage and consultation management and standardized third-party API integration and request models
+  - Designed and implemented RESTful APIs for storing and retrieving expert profiles and consultation records
+  - Built an internal SDK from OpenAPI specifications with type-safe wrappers to unify request and response models
+- **Impact**:
+  - Built a management system for expert homepages and consultations
+  - Standardized third-party API integration and request models
 
 ### Recurring Membership Payments
 
 - **Period**: 4 months
-- **Role**: Co-designed the ERD, built the recurring payment system (100%), and implemented Redis seat allocation and concurrency control (100%) on a team of 3
-- **Tech**: TypeScript, NestJS, TypeORM, BullJS, PostgreSQL, AWS ECS, AWS RDS, AWS ElastiCache
+- **Role**: ERD co-design, recurring payment system development, and Redis-based seat allocation and concurrency control (team of 3, recurring payments 100% · seat allocation and concurrency control 100%)
+- **Tech**: TypeScript, NestJS, TypeORM, Bull, PostgreSQL, Amazon ECS, Amazon RDS, Amazon ElastiCache
 - **Details**:
-  - Built RESTful APIs for memberships and payments and integrated a payment gateway to handle card subscriptions, cancellations, and failures
-  - Implemented billing cycles, scheduled retries for failed payments, and automated renewal date adjustments
-  - Used Redis INCR/DECR to prevent race conditions when allocating seats during concurrent payments
-- **Impact**: Automated card payment renewals and prevented overbooking during concurrent checkouts
+  - Built RESTful APIs for membership and payment management
+  - Integrated a payment gateway for recurring card payment registration, cancellation, and failure handling
+  - Implemented billing cycle management with automatic renewal date adjustments and regular retries for failed payments
+  - Prevented race conditions during concurrent payments with Redis INCR/DECR operations on seat counts
+- **Impact**:
+  - Automated recurring card payment renewals
+  - Prevented overbooking during concurrent checkouts
 
 ### In-Service Advertising
 
 - **Period**: 2 months
-- **Role**: Co-designed the ad data model and ERD, developed ad APIs (≥70%), and integrated third-party ad platforms (100%) on a team of 2
-- **Tech**: TypeScript, NestJS, TypeORM, BullJS, PostgreSQL, AWS ECS, AWS RDS, AWS ElastiCache
-- **Details**: Built APIs to serve and manage ad placements and expert profile ads and collected impressions and clicks from third-party platforms
-- **Impact**: Enabled both ad formats in the service and improved performance measurement with impression and click data
+- **Role**: Ad data model and ERD co-design, ad API development, and third-party ad platform integration (team of 2, ad APIs ≥70% · platform integration 100%)
+- **Tech**: TypeScript, NestJS, TypeORM, Bull, PostgreSQL, Amazon ECS, Amazon RDS, Amazon ElastiCache
+- **Details**:
+  - Built APIs for serving and managing ad placements and expert profile ads
+  - Collected impression and click data from third-party platforms
+- **Impact**:
+  - Enabled both ad formats in the service
+  - Improved ad performance measurement with impression and click data
 
 ### TypeScript Adoption and NestJS Migration
 
 - **Period**: 6 months
-- **Role**: Designed the ERD, developed APIs (≥70%), and wrote data migration scripts (≥50%) on a team of 2
-- **Tech**: TypeScript, NestJS, TypeORM, BullJS, PostgreSQL, AWS ECS, AWS RDS, AWS ElastiCache
+- **Role**: ERD design, API development, and data migration scripting (team of 2, APIs ≥70% · migration scripts ≥50%)
+- **Tech**: TypeScript, NestJS, TypeORM, Bull, PostgreSQL, Amazon ECS, Amazon RDS, Amazon ElastiCache
 - **Details**:
-  - Analyzed the legacy system, derived types from data models, and restructured service modules for maintainability and scalability
-  - Built a strongly typed TypeORM Query Builder wrapper, optimized queries, and distributed read load with Redis caching
-  - Consolidated bulk messaging on an asynchronous queue and built a shared interface and SDK for interservice messaging
-  - Packaged shared modules in a private npm registry for reuse across services
-  - Prototyped an admin dashboard to validate operations and monitoring features
+  - Defined types from data models and restructured service modules for maintainability and scalability based on analysis of the legacy system
+  - Built a strongly typed wrapper for TypeORM Query Builder, optimized queries, and distributed read load with Redis caching
+  - Consolidated bulk messaging on an asynchronous queue and developed a shared interface and SDK for interservice messaging
+  - Packaged shared modules and set up a private npm registry for code sharing across services
+  - Validated operations and monitoring features with an admin dashboard prototype
 - **Impact**:
-  - Cut API response times to under 100ms and supported 3x as many concurrent users by restructuring APIs and reducing cache misses
-  - Reduced runtime errors by 90% with stricter types and caught more errors at build time by enforcing API response types, reducing client errors
+  - Cut API response times to under 100ms and supported 3x as many concurrent users through API restructuring and fewer cache misses
+  - Reduced runtime errors by 90% with stricter type checks, cut client errors, and improved build-time error detection rates by enforcing API response types
   - Improved message processing performance and service throughput with asynchronous bulk delivery

@@ -7,42 +7,42 @@
 
 ## Tech Stack
 
-- React, styled-components, React Helmet, Webpack, AWS S3, React Native, NativeBase, MobX, Sendbird, AWS EC2, Express, Sequelize, MariaDB, Nginx, Python, Android Debug Bridge (ADB)
+- React, styled-components, React Helmet, webpack, Amazon S3, React Native, NativeBase, MobX, Sendbird, Amazon EC2, Express, Sequelize, MariaDB, NGINX, Python, Android Debug Bridge (ADB)
 
 ## Key Projects
 
 ### Android Action Mocking Library
 
 - **Period**: 1 month
-- **Role**: Designed and developed the library (1 member, 100%)
+- **Role**: Library design and development (solo, 100%)
 - **Tech**: Python, Android Debug Bridge (ADB)
 - **Details**:
   - Simulated text input using the Android virtual keyboard layout
-  - Modularized scroll, text input, and touch events to support different simulation scenarios
-- **Impact**: Automated repetitive simulations by scripting user actions
+  - Modularized scroll, text input, and touch events for different simulation scenarios
+- **Impact**:
+  - Automated repetitive simulations with user action scripts
 
 ### Tax Agency App Prototype Development (POC Phase)
 
 - **Period**: 4 months
-- **Role**: Designed and developed the prototype (1 member, 100%)
-- **Tech**: React Native, styled-components, NativeBase, MobX, Sendbird, Express, Sequelize, MariaDB, Nginx, AWS EC2
+- **Role**: Prototype design and development (solo, 100%)
+- **Tech**: React Native, styled-components, NativeBase, MobX, Sendbird, Express, Sequelize, MariaDB, NGINX, Amazon EC2
 - **Details**:
-  - Modeled the data and created an entity-relationship diagram (ERD)
-  - Designed and implemented RESTful APIs with JWT authentication
-  - Implemented state management with MobX and added dynamic routing
+  - Designed the application data models and entity-relationship diagram (ERD) and built RESTful APIs with JWT authentication
+  - Implemented MobX state management and dynamic routing in the React Native app
   - Integrated the Sendbird SDK for real-time chat
-- **Impact**: Completed a proof of concept (POC) for tax consultations and document sharing between tax accountants and clients
+- **Impact**:
+  - Completed a proof of concept (POC) for tax consultations and document sharing between tax accountants and clients
 
 ### Company Website Development
 
 - **Period**: 2 months
-- **Role**: Designed and developed the website (1 member, 100%)
-- **Tech**: React, styled-components, React Helmet, Webpack, AWS S3
+- **Role**: Website design and development (solo, 100%)
+- **Tech**: React, styled-components, React Helmet, webpack, Amazon S3
 - **Details**:
-  - Built a responsive UI for mobile and desktop
-  - Designed a reusable, extensible Carousel component
-  - Built a Video component for Vimeo and YouTube embeds with support for additional media types
-  - Abstracted parallax scrolling into a reusable container for multiple pages
-  - Split code and optimized bundles with Webpack
-  - Set up static hosting on AWS S3 and automated hosting operations
-- **Impact**: Launched and operated the corporate website to showcase the company and its media content
+  - Designed and built a reusable, extensible Carousel component as part of a responsive UI for mobile and desktop
+  - Built an extensible Video component for Vimeo and YouTube embeds and additional media types
+  - Abstracted parallax scrolling into a reusable container component across pages
+  - Optimized bundles with webpack code splitting and set up automated static website hosting on Amazon S3
+- **Impact**:
+  - Launched and operated the corporate website for company information and media content

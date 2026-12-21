@@ -30,13 +30,13 @@ I focus on type safety in TypeScript and on automating tests and deployments.
 
 ## Public Projects
 
-- [@imhonglu/new-wheels](https://github.com/imhonglu/new-wheels/blob/main/README.md) — A TypeScript monorepo that includes [@imhonglu/json-schema](https://github.com/imhonglu/new-wheels/blob/main/libs/json-schema/README.md), a JSON Schema Draft 2020-12 implementation with runtime validation and type inference.
-- [agent-skills](https://github.com/imhonglu/agent-skills/blob/main/README.md) — Reusable coding agent skills available through `npx skills`
-- [sticky-memo](https://github.com/imhonglu/sticky-memo/blob/main/README.md) — A native, multi-window sticky notes app for Windows built with Rust and GPUI
+- [@imhonglu/new-wheels](https://github.com/imhonglu/new-wheels/blob/main/README.md) — TypeScript library monorepo featuring [@imhonglu/json-schema](https://github.com/imhonglu/new-wheels/blob/main/libs/json-schema/README.md), a JSON Schema Draft 2020-12 implementation with runtime validation and type inference
+- [agent-skills](https://github.com/imhonglu/agent-skills/blob/main/README.md) — Reusable coding agent skills distributed via `npx skills`
+- [sticky-memo](https://github.com/imhonglu/sticky-memo/blob/main/README.md) — Native Windows sticky notes app with multi-window support, built with Rust and GPUI
 
 ## Additional Information
 
-- ROK Army System Operation Officer (2011 ~ 2015)  
-- Gunja Technical High School, Department of Electronics (2007 ~ 2010)  
-  - Founding member of the Computer Information & Communication Skills Club  
-  - Awarded at the 2009 Gyeonggi-do Regional Skills Competition 
+- ROK Army System Operation Officer (2011 ~ 2015)
+- Gunja Technical High School, Department of Electronics (2007 ~ 2010)
+  - Founding member of the Computer Information & Communication Skills Club
+  - Awarded at the 2009 Gyeonggi-do Regional Skills Competition

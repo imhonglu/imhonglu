@@ -3,7 +3,7 @@
 # SoftwareInLife
 
 - 2021-04-26 ~ 2021-11-12 (6 months)
-- Joined as a frontend developer, led a three-person team, and designed and built a design system.
+- Joined as a frontend developer, led a three-person team, and designed and built a design system
 
 ## Tech Stack
 
@@ -14,24 +14,26 @@
 ### Next-Generation ERP
 
 - **Period**: 6 months
-- **Role**: Led a team of 3, designed the core architecture, type system, and state management, and built the component library (60% of development)
+- **Role**: Frontend lead, core architecture, type system and state management design, and component library development (team of 3, 60%)
 - **Tech**: TypeScript, React, MobX, Emotion, Storybook, Lerna
 - **Details**:
-  - Analyzed the existing JavaScript codebase and introduced TypeScript incrementally
-  - Designed a Lerna Monorepo and modularized packages to meet the client’s maintainability and scalability requirements
-  - Applied MVC with MobX to decouple the frontend from the backend and simplify testing
+  - Analyzed the existing JavaScript codebase and introduced TypeScript incrementally to meet client requirements
+  - Designed a Lerna monorepo with modular packages to meet the client’s maintainability and scalability requirements
+  - Decoupled the frontend from the backend and simplified testing with a MobX-based MVC architecture
   - Automated component documentation with Storybook and built a type-safe icon library (SVG → web font → typed components)
-  - Defined code review guidelines and introduced PR reviews and pair programming
+  - Established code review guidelines and introduced PR reviews and pair programming
 - **Impact**:
-  - Increased development speed by 30% by making UI components reusable through the design system
+  - Increased development speed by 30% through greater reuse of UI components from the design system
   - Improved code quality and reduced refactoring costs with TypeScript and PR reviews
 
 ### React-Based Teams Addon Performance Optimization
 
 - **Period**: 1 week
-- **Role**: Optimized load times for a client’s Teams Addon (1 developer, 100% contribution)
+- **Role**: Teams Addon load time optimization for a client (solo, 100%)
 - **Tech**: JavaScript, React
 - **Details**:
-  - Modularized components and split code with React.lazy and Suspense
+  - Modularized React components and split code with React.lazy and Suspense
   - Implemented lazy loading for images with Intersection Observer
-- **Impact**: Reduced Largest Contentful Paint (LCP) from at least 5 seconds to 200ms or less, improving initial rendering and perceived performance
+- **Impact**:
+  - Reduced Largest Contentful Paint (LCP) from at least 5 seconds to 200ms or less
+  - Improved initial rendering speed and perceived performance
